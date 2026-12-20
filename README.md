@@ -1,4 +1,11 @@
-# Education Analytics Dashboard
+<h1 align="center">📊 Education Analytics Dashboard</h1>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel">
+  <img src="https://img.shields.io/badge/PivotTables-4CAF50?style=for-the-badge" alt="PivotTables">
+  <img src="https://img.shields.io/badge/KPI%20Analysis-2E7D32?style=for-the-badge" alt="KPI Analysis">
+  <img src="https://img.shields.io/badge/Data%20Analytics-1565C0?style=for-the-badge" alt="Data Analytics">
+</p>
 
 An Excel analytics project exploring the full student journey in an education business — from sales leads and admissions to fee collection, academic performance and placements.
 
